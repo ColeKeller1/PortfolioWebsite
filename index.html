@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cole Keller — Computer Engineer</title>
+<meta name="description" content="Portfolio of Cole Keller, computer engineering student at Arizona State University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     Layout: a slim icon-only nav rail on the left, a bold gradient
+     hero, then simple stacked sections. Nav icons scroll to
+     sections. Everything marked "EDIT ME" is a spot to personalize.
+     ============================================================ -->
+
+<!-- ---- Icon nav rail ---- -->
+<aside class="rail">
+  <a href="#top" class="rail-logo" aria-label="Home">CK</a>
+
+  <nav class="rail-nav" aria-label="Primary">
+    <a href="#top" class="rail-icon active" data-tip="Home">
+      <svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5 10v10h5v-6h4v6h5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a href="#about" class="rail-icon" data-tip="About">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1.2-4 4-6 7-6s5.8 2 7 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </a>
+    <a href="#projects" class="rail-icon" data-tip="Projects">
+      <svg viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5-9 4.5-9-4.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M3 7.5V16l9 4.5 9-4.5V7.5M12 12v8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </a>
+    <a href="#skills" class="rail-icon" data-tip="Skills">
+      <svg viewBox="0 0 24 24"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6.5l-3 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+    <a href="#contact" class="rail-icon" data-tip="Contact">
+      <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </nav>
+
+  <div class="rail-bottom">
+    <button class="rail-icon" id="themeToggle" title="Toggle color theme" aria-label="Toggle color theme">
+      <svg viewBox="0 0 24 24" id="themeIcon"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+    <!-- EDIT ME: swap in your real profile URLs -->
+    <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="rail-icon" data-tip="GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.4 9.4 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .26.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
+    </a>
+    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="rail-icon" data-tip="LinkedIn">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5v6M8 7.7v.01M12 16.5v-3.6c0-1.4 1-2.4 2.3-2.4 1.3 0 2.2 1 2.2 2.4v3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</aside>
+
+<main class="page">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-shape" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <rect x="120" y="70" width="150" height="230" rx="14" transform="rotate(28 195 185)" fill="url(#g1)" opacity="0.9"/>
+        <rect x="60" y="140" width="150" height="230" rx="14" transform="rotate(28 135 255)" fill="url(#g2)" opacity="0.85"/>
+        <circle cx="90" cy="90" r="7" fill="#7ee6b8"/>
+        <circle cx="115" cy="112" r="5" fill="#7ee6b8" opacity="0.8"/>
+        <circle cx="70" cy="115" r="4" fill="#7ee6b8" opacity="0.6"/>
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#7ee6b8"/>
+            <stop offset="1" stop-color="#3b6fe0"/>
+          </linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#3b6fe0"/>
+            <stop offset="1" stop-color="#5b3fe0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div class="hero-text">
+      <p class="hero-hi">Hi</p>
+      <h1>I'm Cole Keller,</h1>
+      <h1 class="hero-role"><span id="typewriter"></span><span class="cursor">|</span></h1>
+      <p class="hero-sub">Computer Engineering, ASU · Class of 2028</p>
+      <a href="#contact" class="btn-outline">Contact me</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <h3 class="section-heading">About</h3>
+    <div class="about-grid">
+      <p class="about-text">
+        <!-- EDIT ME -->
+        I'm currently studying computer engineering at ASU, where most of my time
+        goes toward hands-on, team-based projects rather than the classroom alone.
+        I like working close to the hardware — writing the firmware that makes a
+        sensor, a satellite, or a robot actually do something in the real world.
+        Outside of coursework, I lead a team, write flight software, and build the
+        occasional robot just because it's fun.
+      </p>
+      <ul class="facts">
+        <!-- EDIT ME -->
+        <li>Team Lead, EPICS — anti-poaching tech for South Africa</li>
+        <li>Software team, Sun Devil Satellite Lab (SquidSat)</li>
+        <li>Member, National Society of Leadership and Success</li>
+        <li>Dean's List</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <h3 class="section-heading">Projects</h3>
+    <div class="project-list" id="projectList">
+      <!-- Project entries are injected by script.js from the PROJECTS array -->
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section">
+    <h3 class="section-heading">Skills</h3>
+    <div class="skills-groups" id="skillsGroups">
+      <!-- Skill chips are injected by script.js from the SKILLS object -->
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section section-contact">
+    <h3 class="section-heading center">Get In Touch</h3>
+    <p class="contact-sub">
+      <!-- EDIT ME -->
+      I'm always happy to talk about embedded systems, robotics, or internship
+      opportunities. My inbox is open — say hello.
+    </p>
+
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+      </div>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn-outline contact-submit">Send message</button>
+      <p class="form-output" id="termOutput" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Cole Keller · Built with HTML, CSS &amp; JS</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
